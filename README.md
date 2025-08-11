@@ -6,15 +6,6 @@ I craft streamlined workflows that make engineering processes faster, smarter, a
 
 ---
 
-## 🌍 Outside the Tech Realm  
-
-When I’m not building automation magic, you’ll likely find me **exploring the world with a sketchbook in hand** — part **traveler**, part **artist**, always looking for inspiration beyond the screen.  
-
----
-
-
----
-
 ## 🔧 Expertise  
 - **GitHub & DevOps**: Implementing DevOps best practices, automation workflows, and GitHub integrations to enhance collaboration and delivery.  
 - **Technology Versatility**: Working with diverse tools and platforms, developing specialized skills for rapid adaptation.  
