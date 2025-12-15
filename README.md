@@ -17,7 +17,7 @@ I craft streamlined workflows that make engineering processes faster, smarter, a
 **Bachelor of Engineering in Computer Science**  
 *Jawaharlal Darda Institute of Engineering and Technology, Yavatmal*  
 
-Where my passion for technology took root — from coding my first programs to exploring algorithms, software design, and problem-solving.  
+Where my passion for technology took root — from coding my first programs to exploring new skills and problem-solving.  
 This journey gave me a strong foundation in computer science principles and ignited my drive to keep learning, building, and innovating.  
 
 ---
